@@ -55,8 +55,9 @@ func NewRouter(d Deps) *gin.Engine {
 		panic(fmt.Sprintf("proxies de confianza inválidos: %v", err))
 	}
 
-	// /health en la raíz es la ruta que consultan los orquestadores (Render, Docker); es la misma comprobación.
-	r.GET("/health", health(d.DB))
+	// /health en la raíz es la sonda de vida para los orquestadores (Render, Docker): solo confirma
+	// que el proceso atiende. /api/v1/health además comprueba la base de datos.
+	r.GET("/health", func(c *gin.Context) { c.JSON(http.StatusOK, gin.H{"status": "ok"}) })
 	v1 := r.Group("/api/v1")
 	v1.GET("/health", health(d.DB))
 
