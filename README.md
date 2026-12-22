@@ -2,6 +2,10 @@
 
 **Conciliación bancaria de recaudos, de punta a punta.**
 
+**Demo en línea:** https://cuadre-8g4o.onrender.com (plan gratuito de Render: la primera carga puede tardar unos segundos).
+
+![Captura de la aplicación](docs/captura.webp)
+
 Cuadre automatiza el trabajo diario de un área de Tesorería que vende productos (recargas y paquetes) a través de varios bancos y cooperativas: cruza las ventas contra los créditos bancarios y las retenciones, muestra qué cuadra y qué no, y lleva el cierre del mes hasta la liquidación de comisiones con aprobaciones por rol.
 
 Lo que antes era una hoja de cálculo manual con decenas de miles de filas se convierte en un tablero donde, en una mirada, se ve qué días cuadraron y dónde hay una diferencia.
